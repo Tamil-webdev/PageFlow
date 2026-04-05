@@ -206,11 +206,21 @@ function App() {
               PageFlow
             </p>
             <h1 className="text-3xl font-semibold sm:text-4xl md:text-5xl">
-              LRU Paging Simulator
+              Paging Simulator
             </h1>
+            <h2 className="text-lg font-medium text-slate-200/90 sm:text-xl">
+              LRU Page Replacement Algorithm
+            </h2>
             <p className="mx-auto max-w-2xl text-base text-slate-200/80 sm:text-lg">
-              Visualize how Least Recently Used paging manages memory in real
-              time. Step through each reference or play the full animation.
+              PageFlow is a paging simulator that demonstrates the LRU page
+              replacement algorithm used in virtual memory. Watch page faults,
+              hits, and frame updates as the simulator steps through each page
+              reference.
+            </p>
+            <p className="mx-auto max-w-2xl text-sm text-slate-300/80 sm:text-base">
+              This LRU simulator helps students learn OS concepts like paging,
+              page replacement policies, and how memory is managed under
+              pressure.
             </p>
           </header>
 
